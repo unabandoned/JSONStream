@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.4](https://github.com/unabandoned/JSONStream/compare/jsonstream-v1.4.3...jsonstream-v1.4.4) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#43](https://github.com/unabandoned/JSONStream/issues/43)) ([eb01a59](https://github.com/unabandoned/JSONStream/commit/eb01a5985c7d4085b098bfa26ae5c90adce0a740))
+
 ## [1.4.3](https://github.com/unabandoned/JSONStream/compare/jsonstream-v1.4.2...jsonstream-v1.4.3) (2026-09-23)
 
 
